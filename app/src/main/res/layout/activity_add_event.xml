@@ -1,0 +1,109 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtFormTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add New Event"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            style="@style/EventLabel"
+            android:text="Event Name"/>
+
+        <EditText
+            android:id="@+id/edtName"
+            style="@style/EventInput"
+            android:hint="Enter event name"
+            android:inputType="textCapSentences"/>
+
+        <TextView
+            style="@style/EventLabel"
+            android:text="Event Date"/>
+
+        <EditText
+            android:id="@+id/edtDate"
+            style="@style/EventInput"
+            android:hint="DD/MM/YYYY"
+            android:inputType="date"
+            android:maxLength="10"/>
+
+        <Button
+            android:id="@+id/btnPickDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Date"
+            android:textAllCaps="false"/>
+
+        <TextView
+            style="@style/EventLabel"
+            android:text="Event Location"/>
+
+        <EditText
+            android:id="@+id/edtLocation"
+            style="@style/EventInput"
+            android:hint="Enter location"
+            android:inputType="textCapWords"/>
+
+        <TextView
+            style="@style/EventLabel"
+            android:text="Event Organiser"/>
+
+        <EditText
+            android:id="@+id/edtOrganiser"
+            style="@style/EventInput"
+            android:hint="Enter organiser"
+            android:inputType="textCapWords"/>
+
+        <TextView
+            style="@style/EventLabel"
+            android:text="Event Type"/>
+
+        <Spinner
+            android:id="@+id/spinnerType"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:entries="@array/event_types"/>
+
+        <TextView
+            style="@style/EventLabel"
+            android:text="Event Status"/>
+
+        <Spinner
+            android:id="@+id/spinnerStatus"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:entries="@array/event_status"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            style="@style/EventButton"
+            android:layout_marginTop="24dp"
+            android:text="Save Event"/>
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Cancel"
+            android:textAllCaps="false"
+            android:textColor="@color/primary"
+            android:backgroundTint="@color/white"/>
+
+    </LinearLayout>
+
+</ScrollView>
